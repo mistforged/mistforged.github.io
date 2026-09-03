@@ -104,9 +104,9 @@ button:focus-visible {
 }
 
 .brand img {
-  width: 38px;
+  width: 34px;
   height: 38px;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 nav {
@@ -163,26 +163,26 @@ h3 {
 
 h1 {
   max-width: 850px;
-  margin-bottom: 1.7rem;
-  font-size: clamp(3rem, 7vw, 6.5rem);
+  margin-bottom: 1.5rem;
+  font-size: clamp(2.7rem, 5vw, 4.9rem);
   font-weight: 820;
 }
 
 h2 {
   margin-bottom: 1.25rem;
-  font-size: clamp(2.2rem, 5vw, 4.6rem);
+  font-size: clamp(1.9rem, 3.6vw, 3.45rem);
 }
 
 h3 {
   margin-bottom: 1rem;
-  font-size: clamp(2rem, 3vw, 3.2rem);
+  font-size: clamp(1.65rem, 2.5vw, 2.5rem);
 }
 
 .lede {
   max-width: 720px;
   margin-bottom: 2.2rem;
   color: var(--muted);
-  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  font-size: clamp(1rem, 1.5vw, 1.16rem);
 }
 
 .button-row {
@@ -240,8 +240,7 @@ h3 {
 .brand-mark img {
   width: min(100%, 470px);
   margin-inline: auto;
-  border-radius: 28px;
-  box-shadow: var(--shadow);
+  filter: drop-shadow(0 26px 42px rgba(0, 0, 0, 0.38));
 }
 
 .section {
@@ -414,7 +413,7 @@ h3 {
 
 .page-hero h1 {
   max-width: 960px;
-  font-size: clamp(3rem, 8vw, 6rem);
+  font-size: clamp(2.6rem, 5vw, 4.5rem);
 }
 
 .page-hero .lede {
@@ -463,7 +462,7 @@ h3 {
 
 .prose h2 {
   margin-top: 4rem;
-  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  font-size: clamp(1.55rem, 3vw, 2.2rem);
 }
 
 .prose h2:first-child {
@@ -508,17 +507,24 @@ h3 {
 .feature-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.8rem;
-  margin-block: 2rem;
+  grid-auto-rows: 1fr;
+  gap: 0.7rem;
+  margin-block: 1.6rem;
   padding: 0;
   list-style: none;
 }
 
 .feature-list li {
-  padding: 1rem;
+  display: flex;
+  min-height: 4.35rem;
+  align-items: center;
+  margin: 0;
+  padding: 0.8rem 1rem;
   border: 1px solid var(--line);
-  border-radius: 0.9rem;
+  border-radius: 0.8rem;
   background: rgba(255, 255, 255, 0.025);
+  font-size: 0.96rem;
+  line-height: 1.35;
 }
 
 @media (max-width: 860px) {
@@ -570,7 +576,7 @@ h3 {
   }
 
   h1 {
-    font-size: clamp(2.7rem, 15vw, 4.4rem);
+    font-size: clamp(2.35rem, 11vw, 3.5rem);
   }
 
   .project-card {
