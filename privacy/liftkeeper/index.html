@@ -27,9 +27,10 @@
 
   <main id="main">
     <section class="page-hero site-shell">
-      <p class="eyebrow">Effective September 3, 2026</p>
+      <p class="eyebrow">Effective December 9, 2026</p>
       <h1>Liftkeeper Privacy Policy</h1>
       <p class="lede">This policy explains what information Liftkeeper processes, why it is used, and the choices available to players.</p>
+      <p><a href="#account-deletion">Request Liftkeeper account and data deletion</a></p>
     </section>
 
     <div class="content-grid site-shell">
@@ -38,18 +39,24 @@
           <div class="meta-row"><dt>App</dt><dd>Liftkeeper</dd></div>
           <div class="meta-row"><dt>Developer</dt><dd>Mistforged</dd></div>
           <div class="meta-row"><dt>Package</dt><dd>com.mistforged.liftkeeper</dd></div>
-          <div class="meta-row"><dt>Last updated</dt><dd>September 3, 2026</dd></div>
+          <div class="meta-row"><dt>Last updated</dt><dd>December 9, 2026</dd></div>
         </dl>
       </aside>
 
       <article class="prose">
         <h2>1. Overview</h2>
-        <p>Liftkeeper is an Android game developed and published by Mistforged. The game does not require an account, does not ask for a player’s name, and does not provide cloud save or social features.</p>
+        <p>Liftkeeper is an Android game developed and published by Mistforged. The game works without an account. Starting with version 0.9.1, you may optionally sign in with Google to back up and restore game progress. Signing in does not automatically upload or replace your progress.</p>
         <p>Some technical information may be processed by Google services integrated into the app. The sections below explain those services and the available controls.</p>
 
         <h2>2. Information stored on your device</h2>
-        <p>Game progress, unlocked shifts, medals, settings, and related preferences are stored locally on the device. Mistforged does not receive this local save data.</p>
-        <p>You can remove local data by using Reset Progress inside the game, clearing the app’s storage in Android settings, or uninstalling the app.</p>
+        <p>Game progress, unlocked shifts, medals, settings, and related preferences are stored locally on the device. Without an explicit cloud backup action, this local progression is not uploaded to the cloud backup service. Local settings and privacy choices stay on the device.</p>
+        <p>Reset Progress resets local progression while retaining device preferences and any cloud ownership marker. Clearing Android app storage or uninstalling removes local app files and local backup copies. These actions do not delete your cloud backup or app account.</p>
+
+        <h2 id="cloud-backup">Optional Google account and cloud backup</h2>
+        <p>Google sign-in uses Firebase Authentication to establish an app account. Google and Firebase process the account identifier, Google account name and email address needed for authentication and account display. Your verified name and email are displayed in the Account screen; they are not added to custom gameplay analytics events or the progression backup payload.</p>
+        <p>When you explicitly confirm a backup, Firebase Cloud Firestore stores your campaign scores and medals, Daily results and challenge context, Endless records, tutorial completion and guest unlocks under your account. It also stores ownership, revision and update metadata needed to prevent conflicting writes. The backup database is hosted in the Europe region europe-west3. Google authentication and supporting services may process data in other countries.</p>
+        <p>Opening Account, signing in and connecting backup do not read or upload progression. Check Cloud Backup reads the server copy. Merge, Restore, Clear Cloud Copy and Create Fresh Backup require your choice and confirmation. Local safety copies are kept before progress replacement. Audio, haptics, text size and privacy choices are not synchronized.</p>
+        <p>Signing out stops that app session from using cloud backup and keeps local progress. Clear Cloud Copy clears the remote progression and leaves a revision marker to prevent older devices from bringing it back automatically. It does not delete the Firebase Authentication app account. To request deletion of the account and associated cloud data, use the <a href="#account-deletion">account deletion section below</a>.</p>
 
         <h2>3. Optional anonymous gameplay analytics</h2>
         <p>If you enable “Anonymous gameplay analytics” in the game’s privacy settings, Liftkeeper uses Google Firebase Analytics to process gameplay events such as tutorial progress, shift starts and results, selected settings, and general app interactions.</p>
@@ -83,11 +90,16 @@
           <li><a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a></li>
           <li><a href="https://policies.google.com/technologies/ads">How Google uses information for advertising</a></li>
         </ul>
-        <p>Information may also be disclosed when required by law, to protect users or the service, or as part of a lawful business transfer. Liftkeeper does not provide user accounts or user-generated content.</p>
+        <p>Information may also be disclosed when required by law, to protect users or the service, or as part of a lawful business transfer. Optional Google app accounts are used for authentication and cloud progression. Liftkeeper does not provide user-generated content or public social profiles.</p>
 
         <h2>8. Data retention and deletion</h2>
         <p>Local game data remains on the device until it is reset, cleared, or the app is uninstalled. Data processed by Google services is retained according to the relevant service configuration and Google’s retention policies.</p>
-        <p>Because Liftkeeper does not create user accounts and does not directly collect names or email addresses, Mistforged may not be able to associate technical service data with a specific person. Privacy questions can be sent to the contact address below.</p>
+        <p>Cloud progression is retained until you clear it or request deletion of the app account and associated data. A cleared backup retains minimal ownership and revision metadata to prevent stale devices from restoring an older generation. This marker is distinct from account deletion.</p>
+        <h2 id="account-deletion">Request Liftkeeper account and data deletion</h2>
+        <p>You can request deletion without installing or opening the game. Email <a href="mailto:mistforged.support@gmail.com?subject=Liftkeeper%20account%20and%20data%20deletion">mistforged.support@gmail.com</a> with the subject <strong>Liftkeeper account and data deletion</strong>. Preferably send the request from the Google email address used for Liftkeeper sign-in. If you contact us from another address, identify the sign-in email so we can verify ownership. Opening the email link does not submit a request or automatically delete your account. Do not send your Google password, access tokens or payment details.</p>
+        <p>The same request path is available in the game at Settings → Account &amp; Cloud Save → Request Account Deletion. After verifying ownership, Mistforged will manually delete the Liftkeeper Firebase Authentication account, its cloud progression and associated cloud ownership/reset metadata, and confirm completion by email. We may ask for additional verification before deleting an account. This request does not delete your Google account.</p>
+        <p>We aim to complete deletion requests as soon as reasonably possible, normally within 30 days after ownership is verified. If extra time is needed, we will explain the reason and expected completion date. Security or legal retention that applies to a specific request will be explained to you. We do not retain the account progression for advertising.</p>
+        <p>Device-local saves and safety copies on your devices are removed by clearing Liftkeeper app storage or uninstalling the app. Removing a cloud account does not remotely erase offline devices. Technical analytics or advertising data may not be linked to your Google app account; contact us if you also want help exercising deletion rights for those services.</p>
 
         <h2>9. Children’s privacy</h2>
         <p>Liftkeeper is not directed to children under 13. Mistforged does not knowingly collect personal information directly from children under 13. If you believe a child has provided personal information through a support request, contact us so the matter can be reviewed.</p>
